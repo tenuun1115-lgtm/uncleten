@@ -6,7 +6,6 @@
     <title>Tavtai moril</title>
 </head>
 
-
 <body>
 <p>
     <a href= "mailto:news@num.edu.mn">
