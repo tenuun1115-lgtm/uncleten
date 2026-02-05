@@ -8,7 +8,8 @@
 
 <body>
 <p>
-    <a href= "mailto:news@num.edu.mn">
+    <a href= "mailto:news@num.edu.mn"></a>
+    
 <p>
 </body>
 </html>
