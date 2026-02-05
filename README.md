@@ -10,6 +10,6 @@
 <p>
     <a href= "mailto:news@num.edu.mn"></a>
     
-<p>
+</p>
 </body>
 </html>
